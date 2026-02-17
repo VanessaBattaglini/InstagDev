@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">InstagDev</string>
+
+    <string name="login_screen_text_spain">Español (España)</string>
+    <string name="login_screen_textfield_email">Usuario, correo electrónico o móvil</string>
+    <string name="login_screen_textfield_password">Contraseña</string>
+    <string name="login_screen_button_login">Iniciar Sesión</string>
+    <string name="login_screen_button_forgot_password">¿Olvidaste tu contraseña?</string>
+    <string name="login_screen_button_create_account">Crear cuenta nueva</string>
+
+    <string name="register_screen_movil_number">¿Cuál es tu número de móvil?</string>
+    <string name="register_screen_email">¿Cuál es tu correo electrónico?</string>
+    <string name="register_screen_text_movil">Introduce tu número de móvil de contacto. Nadie lo verá en tu perfil.</string>
+    <string name="register_screen_text_email">Introduce tu correo electrónico. Nadie lo verá en tu perfil.</string>
+    <string name="register_screen_textfiedl_movil">Número de móvil</string>
+    <string name="register_screen_textfiedl_email">Correo Electrónico</string>
+    <string name="register_screen_text2_segurity">Puedes que recibas notificaciones nuestras en Whatsapp y por SMS por motivos de seguridad y para iniciar sesión.</string>
+    <string name="register_screen_text2_segurity_email">Puedes que recibas notificaciones nuestras en tu correo electrónico por motivos de seguridad y para iniciar sesión.</string>
+    <string name="register_screen_button">Siguiente</string>
+    <string name="register_screen_button_register_email">Regístrate con tu correo electrónico</string>
+    <string name="register_screen_button_register_with_phone">Regístrate con tu número móvil</string>
+    <string name="register_screen_text_find_my_account">Buscar mi cuenta</string>
+
+
+
+
+</resources>

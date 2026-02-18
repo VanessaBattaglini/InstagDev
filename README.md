@@ -6,4 +6,5 @@ Aplicación que usa como ejemplo Intagram para hacer login y registro de usuario
   * Retrofit
   * Dogger Hilt
   * SOLID
+  * Firebase
     
